@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Doces da Nana</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        /* Estilo básico */
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #fff5f5;
+            color: #4d3c3c;
+        }
+        header, footer {
+            background-color: #f8d1d1;
+            padding: 20px;
+        }
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        header h1 {
+            margin: 0;
+        }
+        nav a {
+            margin: 0 15px;
+            text-decoration: none;
+            color: #4d3c3c;
+            font-weight: bold;
+        }
+        .banner {
+            background: url('banner.jpg') center/cover no-repeat;
+            height: 300px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            font-size: 2em;
+            text-shadow: 2px 2px 4px #000;
+        }
+        .produtos {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            padding: 20px;
+        }
+        .produto {
+            background-color: #fff;
+            border: 1px solid #f1c0c0;
+            border-radius: 10px;
+            margin: 10px;
+            width: 250px;
+            text-align: center;
+            padding: 15px;
+        }
+        .produto img {
+            width: 100%;
+            border-radius: 10px;
+        }
+        .produto button {
+            background-color: #f08c8c;
+            color: white;
+            border: none;
+            padding: 10px 15px;
+            border-radius: 5px;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+        footer p {
+            margin: 5px 0;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Cabeçalho -->
+    <header>
+        <h1>Doces da Nana</h1>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#loja">Loja</a>
+            <a href="#sobre">Sobre Nós</a>
+            <a href="#contato">Contato</a>
+        </nav>
+    </header>
+
+    <!-- Banner -->
+    <section class="banner" id="home">
+        <div>O sabor da sua infância, feito com carinho!</div>
+    </section>
+
+    <!-- Produtos em destaque -->
+    <section class="produtos" id="loja">
+        <div class="produto">
+            <img src="bolo_chocolate.jpg" alt="Bolo de Chocolate">
+            <h3>Bolo de Chocolate</h3>
+            <p>R$ 75,00</p>
+            <button>Adicionar ao Carrinho</button>
+        </div>
+        <div class="produto">
+            <img src="torta_limao.jpg" alt="Torta de Limão">
+            <h3>Torta de Limão</h3>
+            <p>R$ 60,00</p>
+            <button>Adicionar ao Carrinho</button>
+        </div>
+        <div class="produto">
+            <img src="doces_sortidos.jpg" alt="Doces Sortidos">
+            <h3>Doces Sortidos</h3>
+            <p>R$ 40,00</p>
+            <button>Adicionar ao Carrinho</button>
+        </div>
+    </section>
+
+    <!-- Sobre Nós -->
+    <section id="sobre" style="padding: 40px; text-align:center; background-color:#fff0f0;">
+        <h2>Sobre Nós</h2>
+        <p>
+            O Doces da Nana nasceu do amor por criar momentos especiais. Cada receita é preparada artesanalmente, com ingredientes selecionados e um toque de carinho. Queremos que cada fatia do seu bolo seja um abraço doce, cheio de sabor e boas lembranças.
+        </p>
+    </section>
+
+    <!-- Contato -->
+    <section id="contato" style="padding: 40px; text-align:center;">
+        <h2>Contato</h2>
+        <form style="max-width:400px; margin:auto;">
+            <input type="text" placeholder="Nome" required style="width:100%; padding:10px; margin:5px 0;">
+            <input type="email" placeholder="E-mail" required style="width:100%; padding:10px; margin:5px 0;">
+            <textarea placeholder="Mensagem" required style="width:100%; padding:10px; margin:5px 0;"></textarea>
+            <button type="submit" style="padding:10px 20px; background-color:#f08c8c; color:white; border:none; border-radius:5px;">Enviar</button>
+        </form>
+        <p style="margin-top:15px;">WhatsApp: <a href="https://wa.me/seunumerodetelefone" target="_blank">Clique aqui</a></p>
+    </section>
+
+    <!-- Rodapé -->
+    <footer>
+        <p>© 2025 Doces da Nana - Todos os direitos reservados</p>
+        <p><a href="#politica">Política de Privacidade</a> | <a href="#termos">Termos de Uso</a></p>
+    </footer>
+
+</body>
+</html>
